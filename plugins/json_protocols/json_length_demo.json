@@ -1,0 +1,17 @@
+{
+  "id": "json_length_demo",
+  "name": "长度字段示例",
+  "version": "1.0.0",
+  "framing": {
+    "type": "lengthField",
+    "offset": 1,
+    "size": 1,
+    "endian": "big",
+    "includesHeader": false
+  },
+  "fields": [
+    { "name": "command", "label": "命令", "offset": 0, "size": 1, "type": "uint8" },
+    { "name": "payloadLength", "label": "负载长度（自动填充）", "offset": 1, "size": 1, "type": "uint8" },
+    { "name": "value", "label": "数值", "offset": 2, "size": 2, "type": "uint16", "endian": "big" }
+  ]
+}

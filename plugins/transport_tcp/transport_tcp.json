@@ -1,0 +1,12 @@
+{
+  "id": "transport_tcp",
+  "type": "transport",
+  "name": "TCP 传输",
+  "version": "1.0.0",
+  "dependencies": [],
+  "capabilities": ["stream", "client"],
+  "defaultConfig": {
+    "host": "127.0.0.1",
+    "port": 9000
+  }
+}

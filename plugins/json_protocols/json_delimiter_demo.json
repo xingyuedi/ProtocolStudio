@@ -1,0 +1,15 @@
+{
+  "id": "json_delimiter_demo",
+  "name": "环境数据（起止符）",
+  "version": "1.0.0",
+  "framing": {
+    "type": "delimiter",
+    "start": "AA 55",
+    "end": "0D 0A",
+    "includeDelimiters": false
+  },
+  "fields": [
+    { "name": "temperature", "label": "温度", "offset": 0, "size": 2, "type": "int16", "endian": "little", "scale": 0.1, "unit": "C" },
+    { "name": "humidity", "label": "湿度", "offset": 2, "size": 1, "type": "uint8", "unit": "%" }
+  ]
+}

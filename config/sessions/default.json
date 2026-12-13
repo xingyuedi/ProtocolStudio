@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "name": "default",
+  "channels": [
+    {
+      "channelId": "echo_demo",
+      "name": "回显演示",
+      "transportPluginId": "transport_echo",
+      "protocolPluginId": "protocol_echo",
+      "transportConfig": {},
+      "protocolConfig": {},
+      "enabled": true,
+      "autoOpen": true
+    },
+    {
+      "channelId": "sensor_demo",
+      "name": "传感器（JSON）",
+      "transportPluginId": "transport_echo",
+      "protocolPluginId": "json_sensor",
+      "transportConfig": {},
+      "protocolConfig": {},
+      "enabled": true,
+      "autoOpen": true
+    }
+  ]
+}

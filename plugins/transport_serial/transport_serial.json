@@ -1,0 +1,16 @@
+{
+  "id": "transport_serial",
+  "type": "transport",
+  "name": "串口传输",
+  "version": "1.0.0",
+  "dependencies": [],
+  "capabilities": ["serial", "config:baudRate"],
+  "defaultConfig": {
+    "portName": "COM1",
+    "baudRate": 115200,
+    "dataBits": 8,
+    "parity": "none",
+    "stopBits": 1,
+    "flowControl": "none"
+  }
+}

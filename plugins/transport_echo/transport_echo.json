@@ -1,0 +1,11 @@
+{
+  "id": "transport_echo",
+  "type": "transport",
+  "name": "回环传输",
+  "version": "1.0.0",
+  "dependencies": [],
+  "capabilities": ["loopback", "test"],
+  "defaultConfig": {
+    "failOpen": false
+  }
+}

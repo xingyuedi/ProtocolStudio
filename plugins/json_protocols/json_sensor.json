@@ -1,0 +1,26 @@
+{
+  "id": "json_sensor",
+  "name": "传感器定长帧",
+  "version": "1.0.0",
+  "framing": {
+    "type": "fixed",
+    "size": 8
+  },
+  "fields": [
+    { "name": "deviceId", "label": "设备编号", "offset": 0, "size": 2, "type": "uint16", "endian": "big" },
+    { "name": "temperature", "label": "温度", "offset": 2, "size": 2, "type": "int16", "endian": "big", "scale": 0.1, "unit": "C" },
+    { "name": "status", "label": "状态", "offset": 4, "size": 1, "type": "uint8" },
+    { "name": "flags", "label": "标志位", "offset": 5, "size": 2, "type": "uint16", "endian": "big",
+      "bits": [
+        { "name": "enabled", "label": "启用", "bitOffset": 0, "bitSize": 1 },
+        { "name": "mode", "label": "模式", "bitOffset": 1, "bitSize": 3 },
+        { "name": "alarm", "label": "告警", "bitOffset": 4, "bitSize": 1 }
+      ] }
+  ],
+  "checksum": {
+    "type": "sum8",
+    "offset": 7,
+    "range": [0, 7],
+    "field": "checksum"
+  }
+}

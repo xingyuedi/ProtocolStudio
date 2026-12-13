@@ -1,0 +1,9 @@
+{
+  "id": "protocol_echo",
+  "type": "protocol",
+  "name": "回显协议",
+  "version": "1.0.0",
+  "dependencies": [],
+  "capabilities": ["framing:newline", "loopback"],
+  "defaultConfig": {}
+}

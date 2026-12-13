@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "plugins": {
+    "transport_echo": true,
+    "transport_tcp": true,
+    "transport_serial": true,
+    "protocol_echo": true,
+    "json_sensor": true,
+    "json_delimiter_demo": true,
+    "json_length_demo": true
+  },
+  "session": "config/sessions/default.json",
+  "pluginDirectory": ""
+}
